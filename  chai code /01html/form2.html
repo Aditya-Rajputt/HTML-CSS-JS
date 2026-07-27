@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Form Validation</title>
+  </head>
+  <body>
+    <h1>Account Setup</h1>
+    <!-- Create a form with validation attributes -->
+    <form>
+      <label for="lab">email:</label>
+      <input type="email" required id="lab" placeholder="enter your mail" min="" >
+
+    </form>
+     <form>
+      <label for="text">text:<label>
+      <input type="number" required id="text" placeholder="enter your number" pattern="[0-9]" min="10"
+       max="10">
+
+    </form>
+     <form>
+      <label for="password">password:</label>
+      <input type="password" required id="password" placeholder="enter your password" minlength="5" maxlength="15"  title="hey">
+
+    </form>
+     <form>
+      <label for="lab">comment:</label><br>
+      <textarea minlength="20" maxlength="50"></textarea>
+
+    </form>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+
+        }
+        #parent{
+            display: grid;
+            grid-template-areas:'header header header' 'main main main' 'aujla aujla aujla' ;
+        }
+        .nav{
+            grid-area: header;
+        }
+        .blog{
+            grid-area: main;
+        }
+        .foot{
+            grid-area: aujla;
+        }
+    </style>
+</head>
+<body id="parent">
+    <div class="nav">NAvbar</div>
+    <div class="blog">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Adipisci perferendis cupiditate incidunt unde id nostrum maiores beatae, soluta blanditiis delectus suscipit, sequi ut laborum repellendus, deserunt fugit? Quo, nostrum quod?
+    At laborum maiores qui odio, aut eveniet voluptatem dignissimos incidunt sequi, pariatur, quis quidem deserunt voluptates voluptate nemo exercitationem corporis et quas atque necessitatibus in! Odio dolor nostrum doloremque quia.</div>
+    <div class="foot">xyzz</div>
+    
+</body>
+</html>
